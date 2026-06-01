@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Quiz</h1></header><main>
+<div class="card">
+<p>Wie viele Planeten gibt es?</p>
+<input id="a"><button onclick="c()">Prüfen</button>
+<p id="r"></p>
+</div>
+<script>
+function c(){document.getElementById('r').innerHTML=
+document.getElementById('a').value=='8'?'✅ Richtig':'❌ Falsch';}
+</script></main></body></html>

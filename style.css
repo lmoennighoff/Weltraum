@@ -1,0 +1,7 @@
+body{font-family:Arial;margin:0;background:#08121f;color:white}
+header{background:#173b8f;padding:20px;text-align:center}
+nav{background:#10295f;padding:10px}
+nav a{color:white;margin-right:12px;text-decoration:none}
+main{padding:20px;max-width:1000px;margin:auto}
+.card{background:#122544;padding:15px;border-radius:10px;margin:10px 0}
+button{padding:8px 12px}
